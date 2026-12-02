@@ -1,0 +1,13 @@
+# Maven derleme dosyaları
+target/
+
+# IDE dosyaları
+.vscode/
+.idea/
+
+# Log dosyaları
+logs/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
